@@ -1,8 +1,11 @@
 When we enable ssl on UNIS, only trusted client can connect to UNIS(MS) and post new updates.
 
 For Unis, we have
+
 1. server SSL cert (issued by a trusted authority, e.g., verisign that the client uses to trust the service)
+
 1. our own CA that we use to issue client certs
+
 1. the client certs that our service trust because the root CA (self-signed) is in our CA bundle
  
 In developement/test enviroment, we will need to fake trusted authority by creating fake external CA. Following terminologies have been used throughout.
