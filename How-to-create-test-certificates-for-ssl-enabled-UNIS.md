@@ -182,6 +182,6 @@ MS_CLIENT_KEY = os.path.join(PERISCOPE_ROOT, "ssl/client.key")
 3) Start Unis.
 
 ### How to test
-1. Copy client.pfx  & externalCA.pem files to client's machine
-1. Open browser and import both.
+1. Copy client.pfx  & externalCA.pem files to client's machine.
+1. Open browser and import both. ([see instructions](https://github.com/periscope-ps/unis/wiki/How-to-import-SSL-certificate-to-access-UNIS-via-browser))
 1. Now connect to https://server:port of UNIS.
