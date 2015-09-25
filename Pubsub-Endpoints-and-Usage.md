@@ -24,7 +24,7 @@ The `host` and `port` refer to the target UNIS instance.  These two are the only
 
 # Filtering
 
-The subscription endpoint offers attribute based filtering to complement the categorical filtering from `resourceId`.  Subscriptions can be further filtered by adding a `query` argument to the url as:
+The subscription endpoint offers attribute based filtering to complement the categorical filtering from `resourceType` and `resourceId`.  Subscriptions can be further filtered by adding a `query` argument to the url as:
 
     ws://{host}:{port}/subscribe/{resourceType}/{resourceId}?query={query}
 
