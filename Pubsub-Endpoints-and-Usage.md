@@ -64,7 +64,7 @@ Once a websocket has been created and opened, new subscriptions can be added to 
 
 This JSON has three attributes, `resourceType`, `query`, and `fields` which correspond directly to their counterparts above - a filter on a single `id` can be accomplished with the `query` attribute (the `/{resourceId}` argument above is shorthand for 
 
-    id: {resourceId}
+    'query': { 'id': {resourceId} }
 
 A well-formated query to subscribe to the name of an exnode with a specific id - therefore - would look like the following.
 
