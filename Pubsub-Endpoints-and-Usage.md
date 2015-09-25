@@ -63,7 +63,9 @@ The following are all of the basic endpoints available for subscription. **Note:
 Once a websocket has been created and opened, new subscriptions can be added to the same websocket by submitting a well-formated JSON request as a message on the websocket upstream to UNIS.  This is accomplished in different way depending on the websocket implementation, but generally is accomplished with a `websocket.send(message)` function.  These new subscriptions can accomplish all of the functions listed above, but are formatted as a single JSON object.
 
 This JSON has three attributes, `resourceType`, `query`, and `fields` which correspond directly to their counterparts above - a filter on a single `id` can be accomplished with the `query` attribute (the `/{resourceId}` argument above is shorthand for 
+
     id: {resourceId}
+
 A well-formated query to subscribe to the name of an exnode with a specific id - therefore - would look like the following.
 
     { 'query': { 'id': {resourceId} },
