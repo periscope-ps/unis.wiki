@@ -19,7 +19,7 @@ The `host` and `port` refer to the target UNIS instance.  These two are the only
 `resourceType` is the type of resource - in general - that the subscription will look for.  This is the roughest granularity of filtering available to the pubsub mechanism.  
 **Important:** Every subscription must include a resourceType of some kind to allow the publications to uniquely identify subscriptions.  When constructing the url, this argument is option, but if not provided, must be provided later (more on this in the **Multiple Subscriptions** section).
 
-`resourceId` can be included if a publications on a specific resource are desired.  This is most useful when using the `data/{metadataId}` path, which gives you data from the sensor enumerated by `metadataId`.
+`resourceId` can be included if the publications on a specific resource are desired.  This is most useful when using the `data/{metadataId}` path, which gives you data from the sensor enumerated by `metadataId`.
 
 
 # Filtering
