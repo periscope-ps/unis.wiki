@@ -71,3 +71,5 @@ A well-formated query to subscribe to the name of an exnode with a specific id -
     { 'query': { 'id': {resourceId} },
       'resourceType': 'exnodes',
       'fields': 'name' }
+
+Again, the `resourceType` attribute is **required** and cannot be left out.
