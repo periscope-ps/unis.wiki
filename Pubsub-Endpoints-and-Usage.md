@@ -39,7 +39,7 @@ In addition, the fields returned can be enumerated with the `fields` attribute. 
 
 # Available Endpoints
 
-The following are all of the basic endpoints available for subscription. **Note:** These are a list of `resourceType`s that will result in proper subscriptions.  These are meant to be appended to the full url string, and use in the `resourceType` field when adding multiple subscriptions.  Not included are the minimal `/subscribe` path that results in a NoOp that only opens a websocket with no associated subscription.
+The following are all of the basic endpoints available for subscription. **Note:** These are a list of `resourceType`s that will result in proper subscriptions.  These are meant to be appended to the full url string, and use in the `resourceType` field when adding multiple subscriptions.  Not included is the minimal `/subscribe` path that results in a NoOp that only opens a websocket with no associated subscription.
 
 | resourceType |
 |---|
