@@ -17,7 +17,7 @@ The basic form of a subscription request is as written below.
 The `host` and `port` refer to the target UNIS instance.  These two are the only mandatory arguments.  
 
 `resourceType` is the type of resource - in general - that the subscription will look for.  This is the roughest granularity of filtering available to the pubsub mechanism.  
-**Important:** Every subscription must include a resourceType of some kind to allow the publications to uniquely identify subscriptions.  When constructing the url, this argument is option, but if not provided, must be provided later (more on this in the **Multiple Subscriptions** section).
+**Important:** Every subscription must include a resourceType of some kind to allow the publications to uniquely identify subscriptions.  When constructing the url, this argument is optional, but if not provided, must be provided later (more on this in the **Multiple Subscriptions** section).
 
 `resourceId` can be included if the publications on a specific resource are desired.  This is most useful when using the `data/{metadataId}` path, which gives you data from the sensor enumerated by `metadataId`.
 
@@ -57,6 +57,10 @@ The following are all of the basic endpoints available for subscription. **Note:
 | exnodes |
 | extents |
 
+
+# Publications
+
+Publications are transmitted as a raw JSON string of the object with no extra metadata.
 
 # Multiple Subscriptions
 
