@@ -37,6 +37,26 @@ In addition, the fields returned can be enumerated with the `fields` attribute. 
     ws://{host}:{port}/subscribe/exnodes?fields='selfRef,name'
 
 
+### Additional Filtering Options
+
+By setting the value of a query field to an object instead of a simple value, more complex filters can be created.  For example, in order to create a filter that subscribes to metadata with an id greater than 100,
+the following url can be used.
+
+    ws://{host}:{port}/subscribe/metadata?query='{ "id": { "gt": 100 } }'
+
+Below are the possible filtering conditions:
+
+| Filter | Description | example |
+|---|---|---|
+| gt | Returns objects with the property greater than the provided value | { "id": { "gt": 100 } } |
+| gte | Returns objects with the property greater than or equal to the provided value | { "id": { "gte": 100 } } |
+| lt | Returns objects with the property less than the provided value | { "id": { "lt": 100 } } |
+| lte | Returns objects with the property less than or equal to the provided value | { "id": { "lte": 100 } } |
+| equal | Returns object with the property equal to the provided value | { "id": { "equal": 100 } }
+| reg | Returns objects with the property that matches the given regular expression [As the python re module] | { "name": { "reg": ".tar.gz" } }
+| in | Returns object with the property that is in an array provided as the value. | { "name": { "in": [ "test1.txt", "test2.txt" ] } }
+
+
 # Available Endpoints
 
 The following are all of the basic endpoints available for subscription. **Note:** These are a list of `resourceType`s that will result in proper subscriptions.  These are meant to be appended to the full url string, and use in the `resourceType` field when adding multiple subscriptions.  Not included is the minimal `/subscribe` path that results in a NoOp that only opens a websocket with no associated subscription.
