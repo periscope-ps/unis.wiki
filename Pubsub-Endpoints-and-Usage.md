@@ -46,7 +46,7 @@ the following url can be used.
 
 Below are the possible filtering conditions:
 
-| Filter | Description | example |
+| Filter | Description | Example |
 |---|---|---|
 | gt | Returns objects with the property greater than the provided value | { "id": { "gt": 100 } } |
 | gte | Returns objects with the property greater than or equal to the provided value | { "id": { "gte": 100 } } |
