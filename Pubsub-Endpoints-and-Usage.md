@@ -48,13 +48,13 @@ Below are the possible filtering conditions:
 
 | Filter | Description | Example |
 |---|---|---|
-| gt | Returns objects with the property greater than the provided value | { "id": { "gt": 100 } } |
-| gte | Returns objects with the property greater than or equal to the provided value | { "id": { "gte": 100 } } |
-| lt | Returns objects with the property less than the provided value | { "id": { "lt": 100 } } |
-| lte | Returns objects with the property less than or equal to the provided value | { "id": { "lte": 100 } } |
-| equal | Returns object with the property equal to the provided value | { "id": { "equal": 100 } }
-| reg | Returns objects with the property that matches the given regular expression [As the python re module] | { "name": { "reg": ".tar.gz" } }
-| in | Returns object with the property that is in an array provided as the value. | { "name": { "in": [ "test1.txt", "test2.txt" ] } }
+| gt | Property is greater than the provided value | { "id": { "gt": 100 } } |
+| gte | Property is greater than or equal to the provided value | { "id": { "gte": 100 } } |
+| lt | Property is less than the provided value | { "id": { "lt": 100 } } |
+| lte | Property is less than or equal to the provided value | { "id": { "lte": 100 } } |
+| equal | Property is equal to the provided value | { "id": { "equal": 100 } }
+| reg | Property matches the given regular expression [As the python re module] | { "name": { "reg": ".tar.gz" } }
+| in | Property is in an array provided as the value. | { "name": { "in": [ "test1.txt", "test2.txt" ] } }
 
 
 # Available Endpoints
