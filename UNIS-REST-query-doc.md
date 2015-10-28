@@ -1,4 +1,3 @@
-### This doc is applicable only to pubsub branch on 9 Feb 2015. Will be on merged onto master. Doc will be updated (hopefully) after that
 ## Simple query
 Normally for any field a simple query would work for exact match
 Also you can use `not` for reverse
