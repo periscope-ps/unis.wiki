@@ -28,8 +28,7 @@ General idea is to map periscope.read -> unis.landsat
 where first part is signers name and second part is the attribute.
 For this we create a certificate as
 
-     	creddy --attribute --issuer unis_ID.pem --key unis_private.pem --role landsat --subject-cert 
-periscope_ID.pem --subject-role read --out unis_landsat__periscope_read.pem
+     creddy --attribute --issuer unis_ID.pem --key unis_private.pem --role landsat --subject-cert periscope_ID.pem --subject-role read --out unis_landsat__periscope_read.pem
 
 The resulting file is added to the `/opt/cred` directory which creates the rule.
 Now we do the following :
@@ -38,7 +37,7 @@ Now we do the following :
     creddy --generate random
     creddy --attribute --issuer periscope_ID.pem --key periscope_private.pem --role read --subject-cert random_ID.pem --out random_periscope_read.pem
 
-or signup a user and copy the keys and attribute certs from mongo. (There is a chance that the basic flow already works like this, i.e show some extra data for logged in users - need to test it - can do by just adding a secToken : ['landsat'] to some data and make it invisible in browser and then login and check **TODO**) 
+or signup a user and copy the keys and attribute certs from mongo. (There is a chance that the basic flow already works like this, i.e show some extra data for logged in users - need to test it - can do by just adding a secToken : ['landsat'] to some data and make it invisible in browser and then login and check **Needs verification**) 
 
 - Then send a request to `/exnodes` and now you can access records with `secToken : ['landsat']` in it
 
