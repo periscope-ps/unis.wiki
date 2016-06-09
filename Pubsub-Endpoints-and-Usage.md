@@ -84,8 +84,12 @@ Publications are transmitted as a JSON string with the fields as listed below.
 
 | Field | Description |
 | ----- | ----------- |
-| action | Describes the action take that created the publication, this can be on of POST, PUT, or DELETE. |
+| headers | Header information about the contents of the data |
 | data   | The raw JSON object that was created or modified. |
+
+| Header | Description |
+| ------ | ----------- |
+| action | The HTTP verb that created the change in the data, one of POST, PUT, or DELETE |
 
 # Multiple Subscriptions
 
