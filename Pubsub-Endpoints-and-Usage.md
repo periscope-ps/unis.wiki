@@ -80,7 +80,12 @@ The following are all of the basic endpoints available for subscription. **Note:
 
 # Publications
 
-Publications are transmitted as a raw JSON string of the object with no extra metadata.
+Publications are transmitted as a JSON string with the fields as listed below.
+
+| Field | Description |
+| ----- | ----------- |
+| action | Describes the action take that created the publication, this can be on of POST, PUT, or DELETE. |
+| data   | The raw JSON object that was created or modified. |
 
 # Multiple Subscriptions
 
